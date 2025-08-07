@@ -1,0 +1,147 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "title": "Jollof Rice",
+      "description": "Aromatic rice cooked in tomato sauce with spices",
+      "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400",
+      "ingredients": [
+        "2 cups long grain rice",
+        "4 large tomatoes",
+        "2 red bell peppers",
+        "1 onion",
+        "3 tablespoons vegetable oil",
+        "2 tablespoons tomato paste",
+        "1 teaspoon thyme",
+        "1 teaspoon curry powder",
+        "Salt and pepper to taste"
+      ],
+      "instructions": [
+        "Blend tomatoes, peppers, and onion to make a puree",
+        "Heat oil in a large pot and sauté onions",
+        "Add tomato paste and cook for 2 minutes",
+        "Add the puree and spices, cook for 10 minutes",
+        "Add rice and water, cook until rice is tender"
+      ],
+      "moods": ["😊", "🤗", "😍"],
+      "prepTime": "30 minutes",
+      "cookTime": "45 minutes"
+    },
+    {
+      "id": 2,
+      "title": "Egusi Soup",
+      "description": "Rich and creamy soup with ground melon seeds",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400",
+      "ingredients": [
+        "1 cup ground egusi (melon seeds)",
+        "2 cups spinach or bitter leaf",
+        "1 pound meat or fish",
+        "1 onion",
+        "2 tablespoons palm oil",
+        "2 scotch bonnet peppers",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Cook meat with onions and spices until tender",
+        "Add palm oil and egusi, cook for 5 minutes",
+        "Add vegetables and cook for 3 minutes",
+        "Season with salt and serve hot"
+      ],
+      "moods": ["😌", "😋", "😊"],
+      "prepTime": "20 minutes",
+      "cookTime": "40 minutes"
+    },
+    {
+      "id": 3,
+      "title": "Pounded Yam",
+      "description": "Smooth and stretchy yam paste, perfect comfort food",
+      "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=400",
+      "ingredients": [
+        "4 large yams",
+        "Water for boiling",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Peel and cut yams into chunks",
+        "Boil yams until soft",
+        "Drain and pound until smooth",
+        "Shape into balls and serve with soup"
+      ],
+      "moods": ["😴", "😌", "😢"],
+      "prepTime": "15 minutes",
+      "cookTime": "30 minutes"
+    },
+    {
+      "id": 4,
+      "title": "Suya",
+      "description": "Spicy grilled meat skewers, perfect for excitement",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=400",
+      "ingredients": [
+        "1 pound beef, thinly sliced",
+        "2 tablespoons groundnut powder",
+        "1 tablespoon cayenne pepper",
+        "1 teaspoon paprika",
+        "1 onion, sliced",
+        "2 tomatoes, sliced",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Mix groundnut powder with spices",
+        "Coat meat with the spice mixture",
+        "Thread meat onto skewers",
+        "Grill until cooked through",
+        "Serve with onions and tomatoes"
+      ],
+      "moods": ["🤗", "😋", "😡"],
+      "prepTime": "20 minutes",
+      "cookTime": "15 minutes"
+    },
+    {
+      "id": 5,
+      "title": "Chin Chin",
+      "description": "Sweet and crispy fried dough, great for happy moments",
+      "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400",
+      "ingredients": [
+        "3 cups all-purpose flour",
+        "1/2 cup sugar",
+        "1/2 cup butter",
+        "2 eggs",
+        "1/4 cup milk",
+        "1 teaspoon vanilla extract",
+        "Oil for frying"
+      ],
+      "instructions": [
+        "Mix flour, sugar, and butter",
+        "Add eggs, milk, and vanilla",
+        "Knead into a smooth dough",
+        "Roll out and cut into small squares",
+        "Fry until golden brown"
+      ],
+      "moods": ["😊", "😍", "🤗"],
+      "prepTime": "25 minutes",
+      "cookTime": "20 minutes"
+    },
+    {
+      "id": 6,
+      "title": "Pepper Soup",
+      "description": "Spicy and warming soup, perfect for cold or sad days",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400",
+      "ingredients": [
+        "1 pound goat meat or fish",
+        "2 scotch bonnet peppers",
+        "1 onion",
+        "2 tablespoons pepper soup spice",
+        "1 teaspoon thyme",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Cook meat with onions and spices",
+        "Add peppers and cook for 10 minutes",
+        "Season with salt and serve hot"
+      ],
+      "moods": ["😢", "😴", "😌"],
+      "prepTime": "15 minutes",
+      "cookTime": "45 minutes"
+    }
+  ]
+} 
